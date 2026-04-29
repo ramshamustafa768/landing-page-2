@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  </head>
+  <style>
+
+  html, body {
+  overflow-x: hidden;
+  overflow-y: auto;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.container,
+.row {
+  overflow: hidden;
+}
+
+.position-relative {
+  overflow: hidden;
+}
+    
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ /* =========================
+   MEDIA QUERY RESPONSIVE
+   ========================= */
+
+@media (max-width: 992px) {
+
+  .navbar {
+    margin-left: 10px !important;
+    margin-right: 10px !important;
+    border-radius: 20px !important;
+  }
+
+  .me-auto.d-flex.align-items-end {
+    display: none !important;
+  }
+
+  h1.display-4,
+  h1.display-5 {
+    font-size: 35px !important;
+    line-height: 1.3 !important;
+  }
+
+  p[style*="font-size: 50px"] {
+    font-size: 32px !important;
+  }
+
+  div[style*="margin-left: 500px"] {
+    margin-left: 20px !important;
+    text-align: center;
+  }
+
+  img[style="margin-left: 1000px"] {
+    position: static !important;
+    width: 100% !important;
+    margin: 30px auto !important;
+    display: block;
+  }
+
+  input[placeholder="Enter your email"] {
+    width: 100% !important;
+  }
+
+  input[placeholder="Get "] {
+    position: static !important;
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-top: 10px;
+  }
+
+  .row.row-cols-3 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .col-sm-4 {
+    width: 100% !important;
+  }
+
+  .d-flex.gap-5.mt-5 {
+    flex-wrap: wrap;
+    gap: 20px !important;
+    justify-content: center;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  .navbar-brand img {
+    width: 120px;
+  }
+
+  h1.display-4,
+  h1.display-5 {
+    font-size: 28px !important;
+  }
+
+  h3.card-title {
+    font-size: 22px !important;
+  }
+
+  p.lead {
+    font-size: 15px !important;
+  }
+
+  p[style*="font-size: 50px"] {
+    font-size: 24px !important;
+  }
+
+  div[style*="margin-left: 60px"] {
+    margin-left: 15px !important;
+  }
+
+  div[style*="margin-left: 500px"] h1 {
+    font-size: 30px !important;
+    text-align: center;
+  }
+
+  .card {
+    height: auto !important;
+  }
+
+  .card img {
+    width: 100% !important;
+    height: auto !important;
+  }
+
+  .row.ms-5.me-5 {
+    margin-left: 10px !important;
+    margin-right: 10px !important;
+  }
+
+  .container.my-4 {
+    margin: 10px !important;
+    border-radius: 15px !important;
+  }
+
+  .d-grid.gap-2.d-md-flex {
+    display: flex !important;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 580px) {
+
+  .row.row-cols-3,
+  .row.row-cols-md-3 {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;  
+    gap: 20px;
+  }
+
+  .col {
+    width: 100% !important;
+    display: flex;
+    justify-content: center;
+  }
+
+  .card {
+    width: 95% !important;
+  }
+
+  .card img {
+    width: 100% !important;
+    height: auto !important;
+  }
+}
+
+  </style>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary ms-5 me-5 rounded-pill   py-1">
+  <div class="container mx-4 d-flex justify-content-between  ">
+    <a class="navbar-brand" href="#"> <img src="./ASSETS/Logo.png" alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"  aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" >
+      <ul class="navbar-nav me-auto my-2 my-lg-0   mx-auto d-flex gap-3">
+        <li class="nav-item ">
+          <a class="nav-link active" aria-current="page" href="#">About us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Projects</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link" href="#" role="button" aria-expanded="false">
+            Agents
+          </a>
+        </li>
+        <li class="nav-item ">
+          <a class=nav-link href="#" >Services</a>
+        </li>
+              <li class="nav-item">
+          <a class="nav-link" href="#">Listings </a>
+          </li>
+          <li class="nav-item gap-5 mt-2">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </li>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="me-auto d-flex align-items-end gap-3 my-auto">
+  <a class="nav-link" href="#">Other Services</a>
+  <button class="btn  rounded-pill fs-6 p-2 " style="background-color: rgb(215, 208, 208);" >Contact us</button>
+</div>
+</nav>
+   
+  <div class="container my-4 "   style=" max-width: 1700px; background: linear-gradient(45deg, #cfe2e8 , #f7dcc2 );  border-radius: 10px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">
+     <div class="row  position-relative p-4 pb-0 pe-lg-0 pt-lg-5 align-items-center rounded-3 border shadow-lg "  style="min-height: 500px;">
+     <div class="col-lg-7 p-3 p-lg-5 pt-lg-3"> <h5>Welcome to Real estate</h5> <br>  
+       <h1 class="display-4 fw-bold lh-1 text-body-emphasis">Manage Your Property</h1> <br>
+        <p class="lead">Your will have everything nearby supermarket, buses , station, the carmen neighborhood, etc</p> <br>
+         <div class="d-grid gap-2 d-md-flex justify-content-md-start mb-4 mb-lg-3"> <input type="text" placeholder="Enter your email"     style="padding: 8px; border: 1px solid rgb(181, 180, 180) ;  border-radius: 25px; width: 280px; position: relative;">   <input type="text" placeholder="Get a Quote"  style="padding: 8px; border: 1px solid rgb(181, 180, 180) ;  border-radius: 25px; width: 120px;  background-color: black; line-height: 2; position: absolute; margin-left: 180px; text-align: center; font-size: 15px; ">                 </div> </div> 
+        <img src="./ASSETS/Group 2.png" alt="" class="img-fluid" style="
+  width: 680px;
+           position: absolute; margin-left: 1000px; margin-top: 280px; margin-bottom: 280px;
+           "> </div> </div>  
+                                      
+         <div class="text-center">
+  <h6 style="margin-top: 60px; ">Three steps. Three minutes.</h6>
+  <p style="line-height: 1.2; font-size: 50px; font-weight: bold;">Everything should be this easy.</p>
+</div>
+ <br>          
+ <div class="row ms-5 me-5 justify-content-center " >
+  <div class="col-sm-4 mb-3 mb-sm-0 h-120  "  style="border: 0; outline: none;">
+    <div class="card" style="height: 194px; outline: none;">
+      <div class="card-body">
+        <i class="fa-regular fa-message ms-5"    style="font-size: 45px; color: #686d6e; "></i> <br> <br>
+        <h3 class="card-title">Answer questions</h3>
+        <p class="card-text">Lorem ipsum dolor sit amet consectetur. Adipiscing imperdiet bibendum in in vestibulum. </p>
+      </div>
+    </div>
+  </div>
+  <div class="col-sm-4">
+    <div class="card" style="height: 194px;">
+      <i class="fa-regular fa-envelope  ms-5 mt-1"  style="font-size: 50px; color: chocolate;"></i> <br>
+      <div class="card-body">
+        <h3 class="card-title">Select a quote</h3>
+        <p class="card-text">Lorem ipsum dolor sit amet consectetur. Adipiscing imperdiet bibendum in in vestibulum. .</p>
+  
+      </div></div> </div>
+      <div class="col-sm-4">
+    <div class="card" style="height: 194px;">
+      <div class="card-body">
+        <i class="fa-solid fa-pencil ms-5"   style="font-size: 55px; color: rgb(12, 60, 157);"></i> <br> <br>
+        <h3 class="card-title">Get registered</h3>
+        <p class="card-text">Lorem ipsum dolor sit amet consectetur. Adipiscing imperdiet bibendum in in vestibulum. </p>
+    
+      </div>
+    </div>
+</div>
+</div>   <!---END-->  <br> <br> <br>
+
+<div style="margin-left: 60px;"> <h6>Best Project of the Years</h6></div>  
+<div  style="margin-left: 60px;"><h1 style=" font-size: 50px; font-weight: bold;">Our recent projects</h1></div>      
+<br> <br>
+<!----CARD SECTION 2-->
+
+<div class="row row-cols-3 row-cols-md-3 ms-2 ">
+  <div class="col" >
+    <div class="card h-100" style="width: 500px; border-radius: 15px;" >
+      <img src="./ASSETS/3d-rendering-house-model (1) 1.png" class="card-img-top bg-secondary" style=" height: 300px; object-fit: cover;" alt="..." >
+      <div class="card-body">
+        <h5 class="card-title" style="font-size: 30px; font-weight: bold;">Sobha Hearland II Villas</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet consectetur. Adipiscing imperdiet bibendum.</p>
+        <img src="./ASSETS/Stars.png" alt=""  >  <p style="display: inline; margin-left: 20px;">4.38</p>
+      </div>
+    </div>
+  </div>
+    <div class="col" >
+    <div class="card h-100" style="width: 500px; border-radius: 15px;" >
+      <img src="./ASSETS/3d-rendering-house-model (3) 1.png" class="card-img-top bg-secondary" style=" height: 300px; object-fit: cover;" alt="..." >
+      <div class="card-body">
+        <h5 class="card-title" style="font-size: 30px; font-weight: bold;">Sobha Hearland II Villas</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet consectetur. Adipiscing imperdiet bibendum.</p>
+        <img src="./ASSETS/Stars.png" alt=""  >  <p style="display: inline; margin-left: 20px;">4.38</p>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="col" >
+    <div class="card h-100" style="width: 500px; border-radius: 15px; overflow-hidden;" >
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6-PQB6QRs3ywsiUT3FDdUHbutnyWWWjgYgg&s" class="" style=" width:499px; height: 300px; object-fit: cover;" alt="..." >
+      <div class="card-body">
+        <h5 class="card-title" style="font-size: 30px; font-weight: bold;">Sobha Hearland II Villas</h5>
+        <p class="card-text">Lorem ipsum dolor sit amet consectetur. Adipiscing imperdiet bibendum.</p>
+        <img src="./ASSETS/Stars.png" alt=""  >  <p style="display: inline; margin-left: 20px;">4.38</p>
+      </div>
+    </div>
+  </div>
+</div> <br><br><br>
+<div style="margin-left: 500px;"> <h1 style="font-size: 58px; font-weight: bolder;">We are a global, boutique  <br>real estate brokerage</h1></div>
+<!---HERO SECTION 2-->     <div class="row flex-lg-row-reverse align-items-center g-5 py-5"> <div class="col-10 col-sm-8 col-lg-6"> <img src="./ASSETS/Group 20 (1).png" class="d-block mx-lg-auto img-fluid" alt="Bootstrap Themes" width="400" height="300" loading="lazy"> </div> 
+<div class="col-lg-6 "> 
+  <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3 ms-4">The transfer of real estate</h1>
+   <p class="lead ms-4">Quickly design and customize responsive mobile-first sites with Bootstrap, the world’s most popular front-end open source toolkit, featuring Sass variables and mixins, responsive grid system, extensive prebuilt components, and powerful JavaScript plugins.</p> 
+   <div class="d-grid gap-2 d-md-flex justify-content-md-start ms-4"> <button type="button" class="btn btn-primary btn-lg px-4 me-md-2" style="border-radius: 22px; background-color: black;">Primary</button> <button type="button" class="btn btn-outline-secondary btn-lg px-4" style="border-radius: 22px;">Default</button>  </div>  <div class="d-flex gap-5 mt-5">
+
+  <div style="margin-left: 80px;">
+    <h1 class="fw-bold">12+</h1>
+    <p>Customers</p>
+  </div>
+
+  <div>
+    <h1 class="fw-bold">14+</h1>
+    <p>Offices</p>
+  </div>
+
+  <div>
+    <h1 class="fw-bold">10+</h1>
+    <p>Students</p>
+  </div>
+
+</div></div> </div> </div>
+
+<!-----FOOTER START-->
+ <div class="container my-4 "   style=" max-width: 1700px; background: linear-gradient(45deg, #cfe2e8 , #f7dcc2 );  border-radius: 10px; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">
+     <div class="row  position-relative p-4 pb-0 pe-lg-0 pt-lg-5 align-items-center rounded-3 border shadow-lg "  style="min-height: 500px;">
+       <div class="col-lg-7 p-3 p-lg-5 pt-lg-3">
+       <h1 class="display-4 fw-bold lh-1 text-body-emphasis">Subscribe Our Newsletter</h1> <br>
+        <p class="lead">Your will have everything nearby supermarket, buses , station, the carmen neighborhood,Lorem ipsum dolor sit amet consectetur. Feugiat ut aliquet sit pellentesque sollicitudin. Egestas faucibus lacus diam in senectus consectetur. Mattis elit adipiscing quisque tellus scelerisque vehicula ante nunc. etc</p> <br>
+         <div class="d-grid gap-2 d-md-flex justify-content-md-start mb-4 mb-lg-3"> <input type="text" placeholder="Enter your email"     style="padding: 8px; border: 1px solid rgb(181, 180, 180) ;  border-radius: 25px; width: 280px; position: relative;">   <input type="text" placeholder="Get a Quote"  style="padding: 8px; border: 1px solid rgb(181, 180, 180) ;  border-radius: 25px; width: 120px;  background-color: black; line-height: 2; position: absolute; margin-left: 180px; text-align: center; font-size: 15px; ">                   <!---<button type="button" class="btn btn-primary btn-lg px-4 me-md-2 fw-bold">Primary</button> <button type="button" class="btn btn-outline-secondary btn-lg px-4">Default</button> nter your email--> </div> </div> 
+       <!--<div class="col-lg-4 offset-lg-1 p-0 overflow-hidden shadow-lg">-->   <img src="./ASSETS/3d-rendering-isometric-fdgdf 1 (2).png" alt="" class="img-fluid" style="
+  width: 680px;
+           position: absolute; margin-left: 1000px; margin-top: 280px; margin-bottom: 280px;
+           "> </div> </div> 
+
+   
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>  
